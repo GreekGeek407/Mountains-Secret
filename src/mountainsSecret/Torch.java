@@ -17,10 +17,28 @@ public class Torch extends Item {
 	}
 	
 	@Override
+	public boolean uniqueCommand(String command) {
+		if (command.equals("light")) {
+			light();
+			return true;
+		}
+		else if (command.equals("extinguish")) {
+			extinguish();
+			return true;
+		}
+		return false;	
+	}
+	
+	@Override
 	public void light() {
 		if (!lit) {
-			Game.print("You use a match to light the " + direction + " torch.");
+			if (Game.getItem("matchbook") != null) {
+				Game.print("You use a match to light the " + direction + " torch.");
 			lit = true;
+			Game.checkTorchPuzzle();
+			}
+			else
+				Game.print("You need something that can make fire to light a torch.");
 		}
 		else
 			Game.print("The " + direction + " torch is already lit.");
@@ -31,6 +49,7 @@ public class Torch extends Item {
 		if (lit) {
 			Game.print("You extinguish the " + direction + " torch.");
 			lit = false;
+			Game.checkTorchPuzzle();
 		}
 		else
 			Game.print("The " + direction + " torch is already unlit.");

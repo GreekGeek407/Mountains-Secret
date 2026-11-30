@@ -125,40 +125,40 @@ public class Game {
 				}
 				readItem(itemName);
 				break;
-			case "light":
-				if (fullCommand.length < 2) {
-					print("Specify what you're lighting!");
-					break;
-				}
-				itemName = "";
-				for (int i = 1; i < fullCommand.length; i++) {
-					itemName += fullCommand[i];
-					if (i < fullCommand.length - 1)
-						itemName += " ";
-				}
-				if (itemName.equals("torch")) {
-					Game.print("Specify which torch to light (north, south, east, or west).");
-					break;
-				}
-				lightItem(itemName);
-				break;
-			case "extinguish":
-				if (fullCommand.length < 2) {
-					print("Specify what you're extinguishing!");
-					break;
-				}
-				itemName = "";
-				for (int i = 1; i < fullCommand.length; i++) {
-					itemName += fullCommand[i];
-					if (i < fullCommand.length - 1)
-						itemName += " ";
-				}
-				if (itemName.equals("torch")) {
-					Game.print("Specify which torch to extinguish (north, south, east, or west).");
-					break;
-				}
-				extinguishItem(itemName);
-				break;
+//			case "light":
+//				if (fullCommand.length < 2) {
+//					print("Specify what you're lighting!");
+//					break;
+//				}
+//				itemName = "";
+//				for (int i = 1; i < fullCommand.length; i++) {
+//					itemName += fullCommand[i];
+//					if (i < fullCommand.length - 1)
+//						itemName += " ";
+//				}
+//				if (itemName.equals("torch")) {
+//					Game.print("Specify which torch to light (north, south, east, or west).");
+//					break;
+//				}
+//				lightItem(itemName);
+//				break;
+//			case "extinguish":
+//				if (fullCommand.length < 2) {
+//					print("Specify what you're extinguishing!");
+//					break;
+//				}
+//				itemName = "";
+//				for (int i = 1; i < fullCommand.length; i++) {
+//					itemName += fullCommand[i];
+//					if (i < fullCommand.length - 1)
+//						itemName += " ";
+//				}
+//				if (itemName.equals("torch")) {
+//					Game.print("Specify which torch to extinguish (north, south, east, or west).");
+//					break;
+//				}
+//				extinguishItem(itemName);
+//				break;
 			case "exit":
 				print("Come back soon!");
 				break;
@@ -219,8 +219,17 @@ public class Game {
 				print("Succesfully loaded previous save.");
 				break;
 			default:
-				print("Error: invalid command");
-				break;
+				if (fullCommand.length > 1) {
+					itemName = "";
+					for (int i = 1; i < fullCommand.length; i++) {
+						itemName += fullCommand[i];
+						if (i < fullCommand.length - 1)
+							itemName += " ";
+					}
+					uniqueCommand(itemName, command);
+				}
+				else
+					print("Error: invalid command");
 			} // end switch (command)
 			
 		//} // end while loop
@@ -341,46 +350,62 @@ public class Game {
 			print("You don't have a " + itemName + " to read.");
 	}
 	
-	public static void lightItem(String itemName) {
+	public static void uniqueCommand(String itemName, String command) {
 		Item i = currentRoom.getItem(itemName);
 		if (i != null) {
-			if (getItem("matchbook") != null) {
-				i.light();
-				if (rooms.get("Torch Room").getItem("mirror") == null && getItem("mirror") == null) {
-					checkTorchPuzzle();
-				}
-			}
-			else
-				print("You have nothing to light a fire.");
+			i.uniqueCommand(command);
+			return;
 		}
-			
-		else
-			print("There is no " + itemName + " to light.");
+		i = getItem(itemName);
+		if (i != null) {
+			i.uniqueCommand(command);
+			return;
+		}
 	}
 	
-	public static void extinguishItem(String itemName) {
-		Item i = currentRoom.getItem(itemName);
-		if (i != null) {
-			i.extinguish();
-			if (rooms.get("Torch Room").getItem("mirror") == null && getItem("mirror") == null) {
-				checkTorchPuzzle();
-			}
-		}	
-		else
-			print("There is no " + itemName + " to extinguish.");
-	}
+//	public static void lightItem(String itemName) {
+//		Item i = currentRoom.getItem(itemName);
+//		if (i != null) {
+//			if (getItem("matchbook") != null) {
+//				i.light();
+//				if (rooms.get("Torch Room").getItem("mirror") == null && getItem("mirror") == null) {
+//					checkTorchPuzzle();
+//				}
+//			}
+//			else
+//				print("You have nothing to light a fire.");
+//		}
+//			
+//		else
+//			print("There is no " + itemName + " to light.");
+//	}
+//	
+//	public static void extinguishItem(String itemName) {
+//		Item i = currentRoom.getItem(itemName);
+//		if (i != null) {
+//			i.extinguish();
+//			if (rooms.get("Torch Room").getItem("mirror") == null && getItem("mirror") == null) {
+//				checkTorchPuzzle();
+//			}
+//		}	
+//		else
+//			print("There is no " + itemName + " to extinguish.");
+//	}
 	
 	public static void checkTorchPuzzle() {
-		if (currentRoom.getName().equals("Torch Room")) { // this is a mess but it works
-			if (currentRoom.getItem("north torch").isLit() && 
-				currentRoom.getItem("west torch").isLit() && 
-				!currentRoom.getItem("south torch").isLit() && 
-				!currentRoom.getItem("east torch").isLit()) {
-				rooms.get("Torch Room").addItem(new Mirror());
-				Game.print("As you step back from the torch, a small tile slides "
+		if (rooms.get("Torch Room").getItem("mirror") == null && getItem("mirror") == null) {
+			if (currentRoom.getName().equals("Torch Room")) { // this is a mess but it works
+				if (currentRoom.getItem("north torch").isLit() && 
+						currentRoom.getItem("west torch").isLit() && 
+						!currentRoom.getItem("south torch").isLit() && 
+					!currentRoom.getItem("east torch").isLit()) {
+					rooms.get("Torch Room").addItem(new Mirror());
+					Game.print("As you step back from the torch, a small tile slides "
 						+ "away from the wall, revealing a sparkling hand mirror.");
+				}
 			}
 		}
+		
 	}
 	public static void loadRoomDescriptions() {
 		try {

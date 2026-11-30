@@ -1,0 +1,12 @@
+
+CONVO 1
+Well met, traveler. Might I ask what you're searching for so intently?
+Was something discovered around here recently?>2Discovered is not the word I'd use- unearthed, maybe, or disturbed. Why do you ask?
+Get out of my way!>
+Who are you??>
+#
+CONVO 2
+What do you hope to gain from this so-called discovery?
+Adventure!>
+Money!>
+Fame!>

@@ -26,7 +26,7 @@ public class DialogUtility {
 			BufferedWriter writer = new BufferedWriter(new FileWriter(output));
 			Scanner fileScan = new Scanner(new File(input));
 			int numConvos = Integer.parseInt(fileScan.nextLine());
-			writer.write("@Override\npublic void talk() {\n\tswitch(dialogState) {\n\t\t");
+			writer.write("@Override\npublic void talk() {\n\tswitch(getDialogState()) {\n\t\t");
 			for (int i = 0; i < numConvos; i++) {
 				writer.write("case " + (i+1) + ":\n\t\t\t");
 				writer.write("conversation" + (i+1) + "();\n\t\t\tbreak;\n");
@@ -75,7 +75,7 @@ public class DialogUtility {
 						//System.out.println(j);
 						writer.write("case " + caseNum + ":\n");
 						writer.write("\tsay(\"" + targets.get(j) + "\");\n");
-						writer.write("\tdialogState = " + j + ";\n\tbreak;\n");
+						writer.write("\tsetDialogState(" + j + ");\n\tbreak;\n");
 						caseNum++;
 					}
 					writer.write("default:\n\t");

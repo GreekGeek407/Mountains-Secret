@@ -48,6 +48,10 @@ public class Item implements Serializable {
 		Game.print("The " + name + " has nothing worth reading.");
 	}
 	
+	public boolean uniqueCommand(String command) {
+		return false;
+	}
+	
 	public void light() {
 		Game.print("You can't light the " + name + "!");
 	}

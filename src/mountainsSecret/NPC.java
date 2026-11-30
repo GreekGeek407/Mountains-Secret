@@ -5,17 +5,27 @@ import javax.swing.JOptionPane;
 public class NPC {
 	
 	private String name;
+	private int dialogState;
 	
 	public NPC(String n) {
 		name = n;
+		dialogState = 1;
 	}
 
 	public String getName() {
 		return name;
 	}
+	
+	public int getDialogState() {
+		return dialogState;
+	}
 
 	public void setName(String name) {
 		this.name = name;
+	}
+	
+	public void setDialogState(int state) {
+		dialogState = state;
 	}
 	
 	public void say(String dialog) {
