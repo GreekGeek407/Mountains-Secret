@@ -36,9 +36,10 @@ public class World {
 		shrine.addExit(treasureRoom, 0);
 		shrine.addExit(antechamber, 1);
 		treasureRoom.addExit(shrine, 1);
+		quarry.addItem(new Engraving());
 		antechamber.addItem(new Matchbook());
 		//torchRoom.addItem(mirror);
-		submergedVault.addItem(new WhiteRose());
+		submergedVault.addItem(new Rose());
 		treasureRoom.addItem(new Chest());
 		
 		Torch northTorch = new Torch("north");
@@ -50,12 +51,12 @@ public class World {
 		torchRoom.addItem(southTorch);
 		torchRoom.addItem(westTorch);
 		// eventually the antechamber will start locked, probably involves NPCs
-		// antechamber.setLocked(true);
+		//antechamber.setLocked(true);
 		submergedVault.setLocked(true);
 		
+		quarry.setNPC(new MysteriousWoman());
 		shrine.setNPC(new Golem());
 		//quarry.setNPC(new TestNPC());
-		
 		return quarry;
 	}
 	

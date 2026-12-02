@@ -5,6 +5,7 @@ import java.io.File;
 import java.io.FileWriter;
 import java.io.IOException;
 import java.util.HashMap;
+import java.util.LinkedHashMap;
 import java.util.Scanner;
 
 public class DialogUtility {
@@ -33,7 +34,7 @@ public class DialogUtility {
 			}
 			writer.write("\t}\n}");
 			for (int i = 0; i < numConvos; i++) {
-				HashMap<Integer, String> targets = new HashMap<>();
+				LinkedHashMap<Integer, String> targets = new LinkedHashMap<>();
 				boolean hasResponses = !fileScan.nextLine().contains("END");
 				writer.write("public void conversation" + (i+1) + "()" + " {\n");
 				writer.write("\tsay(\"" + fileScan.nextLine() + "\");\n");

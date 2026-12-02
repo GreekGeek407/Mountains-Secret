@@ -21,7 +21,7 @@ public class Mirror extends Item {
 				// without having to copy/paste the whole paragraph into here
 				used = true;
 				Game.rooms.get("Submerged Vault").setLocked(false);
-				Game.rooms.get("Reflecting Pool").setDescription("The pool has been drained. [TEMPORARY DESCRIPTION]");
+				Game.getCurrentRoom().updateDescription();
 			}
 			else
 				Game.print("You manipulate the beam of light once again, but nothing new happens.");

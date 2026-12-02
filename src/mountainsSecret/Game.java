@@ -11,19 +11,22 @@ import java.io.FileOutputStream;
 import java.io.IOException;
 import java.io.ObjectInputStream;
 import java.io.ObjectOutputStream;
-
 import javax.swing.*;
 
 public class Game {
 	
 	public static HashMap<String, String> roomDescriptions = new HashMap<>();
+	public static HashMap<String, String> updatedRoomDescs = new HashMap<>();
 	public static HashMap<String, Room> rooms = new HashMap<>();
 	private static Room currentRoom = World.buildWorld();
 	private static ArrayList<Item> inventory = new ArrayList<>();
 	private static UserInterface ui;
 	
+	private static boolean blessed; // blessed status flag to open antechamber
+	
 	public static void main(String[] args) {
 		// runGame();
+		addInventoryItem(new Rose());
 		runGameGUI();
 	}
 	
@@ -188,12 +191,34 @@ public class Game {
 				}
 				useItem(itemName);
 				break;
+			case "give":
+				if (fullCommand.length < 2) {
+					print("Specify who you're giving to and which item.");
+					break;
+				}
+				itemName = fullCommand[1];
+				if (fullCommand.length < 3) {
+					print("Specify who you're giving the " + itemName + " to.");
+					break;
+				}
+				npcName = fullCommand[2];
+				if (currentRoom.getNPC().getName().equals(npcName)) {
+					currentRoom.getNPC().give(getItem(itemName));
+				}
+				else
+					print("There's nobody named " + npcName + " in this room.");
+				break;
 			case "talk":
 				if (fullCommand.length < 2) {
 					print("Specify the name of who you're talking to.");
 					break;
 				}
-				npcName = fullCommand[1];
+				npcName = "";
+				for (int i = 1; i < fullCommand.length; i++) {
+					npcName += fullCommand[i];
+					if (i < fullCommand.length - 1)
+						npcName += " ";
+				}
 				if (currentRoom.getNPC() != null && currentRoom.getNPC().getName().equals(npcName)) {
 					currentRoom.getNPC().talk();
 				}
@@ -344,10 +369,16 @@ public class Game {
 	
 	public static void readItem(String itemName) {
 		Item i = getItem(itemName);
-		if (i != null)
+		if (i != null) {
 			i.read();
-		else
-			print("You don't have a " + itemName + " to read.");
+			return;
+		}
+		i = currentRoom.getItem(itemName);
+		if (i != null) {
+			i.read();
+			return;
+		}
+		print("You don't have a " + itemName + " to read.");
 	}
 	
 	public static void uniqueCommand(String itemName, String command) {
@@ -361,6 +392,7 @@ public class Game {
 			i.uniqueCommand(command);
 			return;
 		}
+		print("That doesn't work.");
 	}
 	
 //	public static void lightItem(String itemName) {
@@ -392,6 +424,14 @@ public class Game {
 //			print("There is no " + itemName + " to extinguish.");
 //	}
 	
+	public static void blessPlayer() {
+		blessed = true;
+	}
+	
+	public static boolean isBlessed() {
+		return blessed;
+	}
+	
 	public static void checkTorchPuzzle() {
 		if (rooms.get("Torch Room").getItem("mirror") == null && getItem("mirror") == null) {
 			if (currentRoom.getName().equals("Torch Room")) { // this is a mess but it works
@@ -419,6 +459,23 @@ public class Game {
 					check = fileScan.nextLine();
 				}
 				roomDescriptions.put(roomName, roomDescription);
+			}
+			fileScan.close();
+		} catch (FileNotFoundException e) {
+			// TODO Auto-generated catch block
+			e.printStackTrace();
+		}
+		try {
+			Scanner fileScan = new Scanner(new File("updated_room_descs.txt"));
+			while (fileScan.hasNextLine()) {
+				String roomName = fileScan.nextLine();
+				String roomDescription = "";
+				String check = fileScan.nextLine();
+				while (!check.equals("#")) {
+					roomDescription += check;
+					check = fileScan.nextLine();
+				}
+				updatedRoomDescs.put(roomName, roomDescription);
 			}
 			fileScan.close();
 		} catch (FileNotFoundException e) {

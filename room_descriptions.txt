@@ -4,9 +4,10 @@ finally arrive at the rumored quarry. In the distance, you can
 see tunnels dug into the side of the mountain with a steady 
 stream of workers hauling chunks of stone. You're more concerned 
 with what's right in front of you: a suspiciously flat section 
-of rock with an old leather satchel resting on the ground. 
+of rock with what looks like words carved into it. There's also a 
+mysterious woman wearing a hooded cloak nearby. 
 
-You will eventually open the exit down into the temple. 
+There is currently nowhere else to go.
 #
 Antechamber
 Climbing down the ladder, you emerge into a room made from 
@@ -15,6 +16,8 @@ as an antechamber for whatever this structure is. Other than
 the ladder you used, the central pillar is covered in a 
 mosaic depicting the elements: fire on the south side, air 
 on the west side, water to the north, and earth to the east. 
+You notice that you're not the first to find this place; an old 
+matchbook lies on the floor.
 
 A doorway leads out of the room on each of the four cardinal 
 directions.
@@ -59,10 +62,9 @@ A massive statue of a regal figure you don't recognize dominates this room.
 The statue holds a rose in its outstretched hand. At the statue's feet, an 
 altar is adorned with what you can only assume are holy symbols. As you enter 
 the room, what initially appears to be a smaller statue steps away from the 
-wall and positions itself in front of the rear exit. 
+wall and positions itself in front of the east exit. 
 
-You can exit west back to the antechamber, or you can talk 
-to the golem and eventually proceed east to the treasure room.
+You can exit west back to the antechamber.
 #
 Treasure Room
 The room at the center of the temple is beautiful, opulent without being 

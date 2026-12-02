@@ -1,0 +1,104 @@
+21
+CONVO 1
+Well met, traveler. Might I ask what you're searching for so intently?
+Was something discovered around here recently?>2Discovered is not the word I'd use- unearthed, maybe, or disturbed. Why do you ask?
+Get out of my way!>7Get out of your way? My friend, I am but one woman. What do you think I'm stopping you from doing?
+Who are you??>12No one of consequence. Not anymore, anyway.
+#
+CONVO 2
+What do you hope to gain from this so-called discovery?
+Adventure!>3Ah, an explorer, then, or else an adrenaline chaser. What makes you search for adventure here?
+Fame and fortune!>4How disappointing. I would advise you to search for something a bit less selfish.
+Nothing, really.>18Nothing? Then why are you here?
+#
+CONVO 3
+Why do you seek adventure?
+For the glory of it!>2You'll find nothing glorious here, I'm afraid. Maybe rethink your goals and come back?
+To find something new!>5The search for knowledge is a noble pursuit indeed.
+For the experience itself!>20The experience of adventuring? So you wish to truly fend for yourself.
+#
+CONVO 4
+Have you come up with a better reason to be searching this place?
+I want to learn something new.>5A scholarly mission, then. Perhaps the pursuit of knowledge will benefit you.
+I just want to experience adventure.>20To experience adventure would do you some good, I think. It does not lack danger, however.
+Nope, I just want fame and fortune!>4Keep thinking. I know there's a better answer in there somewhere.
+#
+CONVO 5
+So it is education you seek. I must warn you, the knowledge you could gain if you press on is not for the faint of heart.
+I can handle it!>6I hope that is the case. You have my blessing to continue your search.
+Maybe not...>5I understand. We are not all equipped to carry the weight of the past.
+#
+CONVO 6 - END
+You have been blessed. Continue on in your quest for knowledge.
+#
+CONVO 7
+What do you believe I'm "in the way" of?
+Treasure!>8So you would waylay an old woman in search of riches. Shameful.
+Secrets!>9You think I am concealing answers from you? I admit, I could get fired up searching for knowledge in my day. Tell me more.
+#
+CONVO 8
+Have you come to apologize?
+I'm sorry you feel offended.>8For heaven's sake, I know you can do better than that.
+I'm sorry I was rude to you.>19Hm, a genuine apology is rare these days. 
+#
+CONVO 9
+What do you think I know that I'm hiding from you?
+Nature's beauty?>10Indeed, although you may know more about that than you think.
+A rare ore deposit?>8So it comes back to money after all. What a shame.
+Secrets about your dating life?>9I'm not honoring that with a response.
+#
+CONVO 10
+Do you truly have what it takes to learn more about the beauty of nature?
+I do.>11Then you may continue with my blessing.
+Maybe not.>10Understandable, not everyone does. Come back when you're ready.
+#
+CONVO 11 - END
+You have been blessed. Continue your search for the wonders of nature.
+#
+CONVO 12
+Do you truly wish to know more about me?
+Who did you used to be?>13I doubt this means anything to you now, but there was a time when I was a Druid.
+What are you doing here now?>15Acting as a guard, or maybe a watcher is more accurate.
+Sorry, not really.>1That's alright.
+#
+CONVO 13
+The Druids were nature's keepers until their home was bought out and razed by some electronics developer. Would you honor our legacy?
+I would.>14Then you have my blessing to continue and learn of the glory of my people.
+Sounds pretty tough...>12Indeed it is. I do not ask you to sit through my sorry tale if you do not wish it.
+#
+CONVO 14 - END
+You have been blessed. Continue your search, and keep the Druids in your heart.
+#
+CONVO 15
+Whether I am a guard, a watcher, or just an old woman, I am far from what I used to be.
+A guard of what?>16Though it pales in comparison to its glory days, a sacred space honoring the beauty of the earth is buried here.
+And what did you used to be?>13I used to be one of the people known as the Druids.
+#
+CONVO 16
+My people created a space where natural things can forever earn the respect they deserve. If you are to continue, you must swear to uphold these ideals.
+I swear.>17Then you have my blessing to continue on to behold the glory of the earth.
+Well...>12That's alright. It is a heavy responsibility.
+#
+CONVO 17 - END
+You have been blessed. Continue your journey, and be sure to appreciate the natural wonders.
+#
+CONVO 18
+If you truly seek nothing, you would not have come all this way...
+I just want to discover something for the sake of it.>13Interesting. You sound not unlike my old people, the Druids.
+I had nothing better to do.>4Surely that is not the case. Search yourself and figure out what it is you really want.
+I don't need to explain myself to you!>8How rude. I was here first, you know.
+#
+CONVO 19
+Your apology is accepted. What do you plan to do moving forward?
+Search for adventure.>3Adventure, hm? Keep talking.
+Search for answers about the past.>12I can help you with that, though I should warn you my past is not so pleasant.
+Search for beauty.>10Ah yes, an answer befitting of my people. I need to be sure you are committed, though.
+#
+CONVO 20
+True adventure is a noble goal, though scarier than some realize. Do you swear to only adventure for the sake of the journey?
+I do.>21Then you have my blessing to continue on your journey, which needs no destination.
+Hold on a second...>3Of course, take your time. It is intimidating to be on one's own.
+#
+CONVO 21 - END
+You have been blessed. Continue to journey for the journey itself.
+#

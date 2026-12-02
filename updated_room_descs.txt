@@ -1,0 +1,41 @@
+Quarry
+Following rumors of a huge discovery at an excavation site, you 
+finally arrive at the rumored quarry. In the distance, you can 
+see tunnels dug into the side of the mountain with a steady 
+stream of workers hauling chunks of stone. You're more concerned 
+with what's right in front of you: an opening in the ground with 
+a ladder leading downward. The woman who blessed you remains nearby. 
+You can exit down the ladder.
+#
+Antechamber
+Climbing down the ladder, you emerge into a room made from 
+beautifully carved polished stone. The room clearly serves 
+as an antechamber for whatever this structure is. Other than 
+the ladder you used, the central pillar is covered in a 
+mosaic depicting the elements: fire on the south side, air 
+on the west side, water to the north, and earth to the east. 
+
+A doorway leads out of the room on each of the four cardinal 
+directions.
+#
+Reflecting Pool
+The air in this room is cool, and the stones on the floor are 
+slightly damp. In the center of the room, a large circular basin that used to be 
+full of water sit. Now that the pool is empty, you realize you can climb 
+down into what appears to be another chamber.
+#
+Submerged Vault
+The vault is surprisingly dry for having been under a pool. 
+A smooth block of clay, previously bearing the white rose, 
+sits in front of you. 
+
+You can climb the ladder back up to the pool room.
+#
+Shrine
+A massive statue of a regal figure you don't recognize dominates this room. 
+The statue holds a rose in its outstretched hand. At the statue's feet, an 
+altar is adorned with what you can only assume are holy symbols. Gently holding 
+the rose, the golem has stepped aside, leaving the east exit open to you. 
+
+You can exit west back to the antechamber, or you can proceed east to the treasure room.
+#

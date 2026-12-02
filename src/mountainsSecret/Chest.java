@@ -1,25 +1,35 @@
 package mountainsSecret;
 
+import javax.swing.JOptionPane;
+
 public class Chest extends Item {
 	
 	private boolean open;
 	private boolean hasOpened;
+	private final String riddle;
 	// private boolean locked // the player might eventually need to solve a riddle
 	
 	public Chest() {
 		super("chest", true);
 		open = false;
 		hasOpened = false;
+		riddle = "I have banks but no money, beds but no bedding, and a mouth but no lips. What am I?";
 	}
 
 	@Override
 	public void open() {
 		if (!open) {
 			if (!hasOpened) {
-				Game.print("You lift the lid and open the chest! Inside, you "
+				String answer = JOptionPane.showInputDialog(null, riddle);
+				if (answer.equals("river")) {
+					Game.print("You lift the lid and open the chest! Inside, you "
 						+ "see a beautiful emerald in the shape of a flower.");
 				Game.getCurrentRoom().addItem(new Emerald());
 				hasOpened = true;
+				}
+				else
+					Game.print("The lid remains closed. Looks like that wasn't it.");
+				
 			}
 			else
 				Game.print("You open the chest again, but nothing else has appeared inside.");

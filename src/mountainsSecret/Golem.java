@@ -8,9 +8,10 @@ public class Golem extends NPC {
 	
 	@Override
 	public void give(Item i) {
-		if (i.getName().equals("whiterose")) {
-			Game.removeInventoryItem("whiterose");
+		if (i.getName().equals("rose")) {
+			Game.removeInventoryItem("rose");
 			say("It is truly beautiful, isn't it? You can clearly be trusted with the treasure. I will step aside.");
+			Game.getCurrentRoom().getExit(0).setLocked(false);
 		}
 		else
 			say("I have no use for your trinkets.");
