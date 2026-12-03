@@ -22,6 +22,7 @@ public class Engraving extends Item {
 						+ "engraving slides back, revealing a hole with a steep stone ladder "
 						+ "leading down into the rock.");
 				Game.getCurrentRoom().getExit(5).setLocked(false);
+				Game.getCurrentRoom().updateDescription();
 				antechamberOpened = true;
 			}
 		}

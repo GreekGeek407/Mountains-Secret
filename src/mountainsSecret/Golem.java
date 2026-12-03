@@ -10,7 +10,7 @@ public class Golem extends NPC {
 	public void give(Item i) {
 		if (i.getName().equals("rose")) {
 			Game.removeInventoryItem("rose");
-			say("It is truly beautiful, isn't it? You can clearly be trusted with the treasure. I will step aside.");
+			say("It is truly beautiful, isn't it? You can clearly be trusted with the treasure - use it well. I will step aside.");
 			Game.getCurrentRoom().getExit(0).setLocked(false);
 		}
 		else
@@ -162,8 +162,8 @@ public class Golem extends NPC {
 				setDialogState(7);
 				break;
 			case 3:
-				say("Then once again, leave me to my duty.");
-				setDialogState(10);
+				say("There isn't much to say about me. My creators built me solely to guard this door, not even giving me a name.");
+				setDialogState(3);
 				break;
 			default:
 				say("Your speech baffles me.");

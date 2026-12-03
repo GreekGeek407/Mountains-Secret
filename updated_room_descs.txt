@@ -5,7 +5,7 @@ see tunnels dug into the side of the mountain with a steady
 stream of workers hauling chunks of stone. You're more concerned 
 with what's right in front of you: an opening in the ground with 
 a ladder leading downward. The woman who blessed you remains nearby. 
-You can exit down the ladder.
+You can proceed down the ladder.
 #
 Antechamber
 Climbing down the ladder, you emerge into a room made from 
@@ -17,6 +17,25 @@ on the west side, water to the north, and earth to the east.
 
 A doorway leads out of the room on each of the four cardinal 
 directions.
+#
+Torch Room
+This room is warmer than the rest of the temple. The floor 
+is covered in a massive charcoal etching of a flame, and four 
+torches hang in sconces, one on each of the square room's 
+four walls. With the puzzle solved, there is now a small compartment 
+open in the wall. 
+
+The room has one doorway on the north wall, leading back to 
+the antechamber.
+#
+Outer Cave
+This cave has a window carved into the rock, cleverly 
+crafted to let light in without being visible from the outside. 
+A beam of sunlight streams in, forming a bright spot on the floor. 
+You notice a beautiful painting depicting the moon, sun, and stars 
+on one of the walls. 
+
+The room has one doorway, leading east back to the antechamber.
 #
 Reflecting Pool
 The air in this room is cool, and the stones on the floor are 
@@ -39,4 +58,12 @@ altar is adorned with what you can only assume are holy symbols. Gently holding
 the rose, the golem has stepped aside, leaving the east exit open to you. 
 
 You can exit west back to the antechamber, or you can proceed east to the treasure room.
+#
+Treasure Room
+The room at the center of the temple is beautiful, opulent without being 
+garish. A chest sits in front of you with small words carved into it. The chest is 
+now empty, and you hold the Druids' Emerald. Use it well.  
+
+If you want to spend more time exploring the temple, you can 
+exit west back to the shrine.
 #

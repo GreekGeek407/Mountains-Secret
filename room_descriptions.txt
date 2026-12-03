@@ -4,7 +4,7 @@ finally arrive at the rumored quarry. In the distance, you can
 see tunnels dug into the side of the mountain with a steady 
 stream of workers hauling chunks of stone. You're more concerned 
 with what's right in front of you: a suspiciously flat section 
-of rock with what looks like words carved into it. There's also a 
+of rock with what looks like an engraving carved into it. There's also a 
 mysterious woman wearing a hooded cloak nearby. 
 
 There is currently nowhere else to go.
@@ -47,8 +47,7 @@ of water sits perfectly still. You can see the room vividly reflected
 on the surface of the water, though you can't make out any details 
 without a closer look. 
 
-The door on the south wall leads back to the antechamber, 
-and you will eventually open the way down to the submerged vault. 
+The door on the south wall leads back to the antechamber. 
 #
 Submerged Vault
 The vault is surprisingly dry for having been under a pool. 
@@ -62,14 +61,13 @@ A massive statue of a regal figure you don't recognize dominates this room.
 The statue holds a rose in its outstretched hand. At the statue's feet, an 
 altar is adorned with what you can only assume are holy symbols. As you enter 
 the room, what initially appears to be a smaller statue steps away from the 
-wall and positions itself in front of the east exit. 
+wall, revealing itself to be a clay golem, and positions itself in front of the east exit. 
 
 You can exit west back to the antechamber.
 #
 Treasure Room
 The room at the center of the temple is beautiful, opulent without being 
-garish. A chest sits in front of you with something engraved on a plaque 
-(there will eventually be a super cool riddle here). Inside the chest, the 
+garish. A chest sits in front of you with small words carved into it. Inside the chest, the 
 temple's treasure waits for you. 
 
 If for some reason you want to leave without the treasure, you can 

@@ -21,6 +21,8 @@ public class Mirror extends Item {
 				Game.rooms.get("Reflecting Pool").updateDescription();
 				Pool p = (Pool) Game.rooms.get("Reflecting Pool").getItem("pool");
 				p.drain();
+				Painting pa = (Painting) Game.getCurrentRoom().getItem("painting");
+				pa.useMirror();
 			}
 			else
 				Game.print("You manipulate the beam of light once again, but nothing new happens.");

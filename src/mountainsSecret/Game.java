@@ -20,13 +20,12 @@ public class Game {
 	public static HashMap<String, Room> rooms = new HashMap<>();
 	private static Room currentRoom = World.buildWorld();
 	private static ArrayList<Item> inventory = new ArrayList<>();
-	private static UserInterface ui;
+	protected static UserInterface ui;
 	
 	private static boolean blessed; // blessed status flag to open antechamber
 	
 	public static void main(String[] args) {
 		// runGame();
-		addInventoryItem(new Rose());
 		runGameGUI();
 	}
 	
@@ -465,10 +464,23 @@ public class Game {
 					rooms.get("Torch Room").addItem(new Mirror());
 					Game.print("As you step back from the torch, a small tile slides "
 						+ "away from the wall, revealing a sparkling hand mirror.");
+					currentRoom.updateDescription();
 				}
 			}
 		}
 		
+	}
+	
+	public static void winGame() {
+		ui.setRoomLabel("You win!");
+		ui.setOutputText("As you focus on the emerald in your hand, you take in the beauty of it. "
+				+ "You realize that whatever monetary value the gem may have, it pales in comparison to "
+				+ "the history and trust put into it. You hold in your hands the last relic of the Druids, and "
+				+ "with it, the legacy of all who have ever cared for green and beautiful things. Bear it well! "
+				+ "Thank you for playing The Mountain's Secret.");
+		for (Room r : rooms.values()) {
+			r.setFinalDescription();
+		}
 	}
 	public static void loadRoomDescriptions() {
 		try {

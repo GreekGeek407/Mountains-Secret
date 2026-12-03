@@ -6,5 +6,9 @@ public class Emerald extends Item {
 		super("emerald");
 	}
 	
+	@Override
+	public void use() {
+		Game.winGame();
+	}
 
 }

@@ -59,10 +59,17 @@ public class Room implements Serializable {
 	
 	public void setDescription(String d) {
 		Game.roomDescriptions.put(name, d);
+		
 	}
 	
 	public void updateDescription() {
 		setDescription(Game.updatedRoomDescs.get(name));
+		Game.ui.refreshRoomDesc();
+	}
+	
+	public void setFinalDescription() {
+		setDescription("Thanks for playing!");
+		Game.ui.refreshRoomDesc();
 	}
 	
 	public void addItem(Item i) {

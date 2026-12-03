@@ -7,13 +7,17 @@ public class Chest extends Item {
 	private boolean open;
 	private boolean hasOpened;
 	private final String riddle;
-	// private boolean locked // the player might eventually need to solve a riddle
 	
 	public Chest() {
 		super("chest", true);
 		open = false;
 		hasOpened = false;
-		riddle = "I have banks but no money, beds but no bedding, and a mouth but no lips. What am I?";
+		riddle = "I have banks but no money, beds but no bedding, and a mouth but no stomach. What am I?";
+	}
+	
+	@Override
+	public void read() {
+		Game.print("The carving on the chest reads, \"" + riddle + "\"");
 	}
 
 	@Override
@@ -24,8 +28,8 @@ public class Chest extends Item {
 				if (answer.equals("river")) {
 					Game.print("You lift the lid and open the chest! Inside, you "
 						+ "see a beautiful emerald in the shape of a flower.");
-				Game.getCurrentRoom().addItem(new Emerald());
-				hasOpened = true;
+					Game.getCurrentRoom().addItem(new Emerald());
+					hasOpened = true;
 				}
 				else
 					Game.print("The lid remains closed. Looks like that wasn't it.");

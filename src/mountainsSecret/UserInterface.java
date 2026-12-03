@@ -106,6 +106,18 @@ public class UserInterface {
     	roomDescArea.setText(Game.getCurrentRoom().getDescription());
         outputArea.append("\n" + text);
     }
+    
+    public void setRoomLabel(String text) {
+    	roomLabel.setText(text);
+    }
+    
+    public void setOutputText(String text) {
+    	outputArea.setText(text);
+    }
+    
+    public void refreshRoomDesc() {
+    	roomDescArea.setText(Game.getCurrentRoom().getDescription());
+    }
 
 
 
