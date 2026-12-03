@@ -48,17 +48,21 @@ public class Item implements Serializable {
 		Game.print("The " + name + " has nothing worth reading.");
 	}
 	
+	public void look() {
+		Game.print("The " + name + " has nothing to look at.");
+	}
+	
 	public boolean uniqueCommand(String command) {
 		return false;
 	}
 	
-	public void light() {
-		Game.print("You can't light the " + name + "!");
-	}
-	
-	public void extinguish() {
-		Game.print("There's nothing to extinguish on the " + name + "!");
-	}
+//	public void light() {
+//		Game.print("You can't light the " + name + "!");
+//	}
+//	
+//	public void extinguish() {
+//		Game.print("There's nothing to extinguish on the " + name + "!");
+//	}
 	
 	public boolean isLit() {
 		return false;

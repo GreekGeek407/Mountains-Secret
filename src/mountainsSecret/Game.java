@@ -78,7 +78,7 @@ public class Game {
 			//print("Enter a command ('exit' to finish)");
 			fullCommand = c
 					.toLowerCase()
-					.replaceAll("\\b(the|to)\\b", "")
+					.replaceAll("\\b(the|to|at)\\b", "")
 					.replaceAll("\\s+", " ")
 					.split(" ");
 			String command = fullCommand[0];
@@ -208,6 +208,19 @@ public class Game {
 				else
 					print("There's nobody named " + npcName + " in this room.");
 				break;
+			case "look":
+				if (fullCommand.length < 2) {
+					print("Specify what you're looking at.");
+					break;
+				}
+				itemName = "";
+				for (int i = 1; i < fullCommand.length; i++) {
+					itemName += fullCommand[i];
+					if (i < fullCommand.length - 1)
+						itemName += " ";
+				}
+				lookItem(itemName);
+				break;
 			case "talk":
 				if (fullCommand.length < 2) {
 					print("Specify the name of who you're talking to.");
@@ -336,6 +349,7 @@ public class Game {
 				print("You take the " + i + " and add it to your inventory.");
 				inventory.add(i);
 				currentRoom.removeItem(itemName);
+				currentRoom.updateDescription();
 			}
 		}
 		else
@@ -379,6 +393,15 @@ public class Game {
 			return;
 		}
 		print("You don't have a " + itemName + " to read.");
+	}
+	
+	public static void lookItem(String itemName) {
+		Item i = currentRoom.getItem(itemName);
+		if (i != null) {
+			i.look();
+		}
+		else
+			Game.print("There's no " + itemName + " to look at.");
 	}
 	
 	public static void uniqueCommand(String itemName, String command) {

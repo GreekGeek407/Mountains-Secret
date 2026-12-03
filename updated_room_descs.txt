@@ -21,7 +21,8 @@ directions.
 Reflecting Pool
 The air in this room is cool, and the stones on the floor are 
 slightly damp. In the center of the room, a large circular basin that used to be 
-full of water sit. Now that the pool is empty, you realize you can climb 
+full of water sit. You can still exit south to the antechamber. 
+Now that the pool is empty, you realize you can also climb 
 down into what appears to be another chamber.
 #
 Submerged Vault

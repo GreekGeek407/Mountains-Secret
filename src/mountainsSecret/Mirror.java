@@ -16,12 +16,11 @@ public class Mirror extends Item {
 				Game.print("You carefully angle the mirror and focus a beam of light on "
 						+ "the gem in the wall. Suddenly, water comes pouring out of the "
 						+ "rock face from the direction of the reflecting pool.");
-				// at some point I would like to figure out how to
-				// update the room description for the reflecting pool
-				// without having to copy/paste the whole paragraph into here
 				used = true;
 				Game.rooms.get("Submerged Vault").setLocked(false);
-				Game.getCurrentRoom().updateDescription();
+				Game.rooms.get("Reflecting Pool").updateDescription();
+				Pool p = (Pool) Game.rooms.get("Reflecting Pool").getItem("pool");
+				p.drain();
 			}
 			else
 				Game.print("You manipulate the beam of light once again, but nothing new happens.");

@@ -29,7 +29,6 @@ public class Torch extends Item {
 		return false;	
 	}
 	
-	@Override
 	public void light() {
 		if (!lit) {
 			if (Game.getItem("matchbook") != null) {
@@ -44,7 +43,6 @@ public class Torch extends Item {
 			Game.print("The " + direction + " torch is already lit.");
 	}
 	
-	@Override
 	public void extinguish() {
 		if (lit) {
 			Game.print("You extinguish the " + direction + " torch.");

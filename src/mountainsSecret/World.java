@@ -39,6 +39,7 @@ public class World {
 		quarry.addItem(new Engraving());
 		antechamber.addItem(new Matchbook());
 		//torchRoom.addItem(mirror);
+		reflectingPool.addItem(new Pool());
 		submergedVault.addItem(new Rose());
 		treasureRoom.addItem(new Chest());
 		
