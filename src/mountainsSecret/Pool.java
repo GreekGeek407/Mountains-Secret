@@ -6,7 +6,7 @@ public class Pool extends Item {
 	
 	public Pool() {
 		super("pool", true);
-		hasWater = false;
+		hasWater = true;
 	}
 	
 	public void drain() {
