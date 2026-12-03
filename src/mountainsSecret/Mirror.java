@@ -18,6 +18,7 @@ public class Mirror extends Item {
 						+ "rock face from the direction of the reflecting pool.");
 				used = true;
 				Game.rooms.get("Submerged Vault").setLocked(false);
+				Game.getCurrentRoom().updateDescription();
 				Game.rooms.get("Reflecting Pool").updateDescription();
 				Pool p = (Pool) Game.rooms.get("Reflecting Pool").getItem("pool");
 				p.drain();

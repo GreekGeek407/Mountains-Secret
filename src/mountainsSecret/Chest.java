@@ -25,19 +25,21 @@ public class Chest extends Item {
 		if (!open) {
 			if (!hasOpened) {
 				String answer = JOptionPane.showInputDialog(null, riddle);
-				if (answer.equals("river")) {
+				if (answer.toLowerCase().equals("river")) {
 					Game.print("You lift the lid and open the chest! Inside, you "
 						+ "see a beautiful emerald in the shape of a flower.");
 					Game.getCurrentRoom().addItem(new Emerald());
 					hasOpened = true;
+					open = true;
 				}
 				else
 					Game.print("The lid remains closed. Looks like that wasn't it.");
 				
 			}
-			else
+			else {
 				Game.print("You open the chest again, but nothing else has appeared inside.");
-			open = true;
+				open = true;
+			}
 		}
 		else
 			Game.print("The chest is already open!");

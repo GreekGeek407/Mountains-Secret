@@ -33,7 +33,8 @@ This cave has a window carved into the rock, cleverly
 crafted to let light in without being visible from the outside. 
 A beam of sunlight streams in, forming a bright spot on the floor. 
 You notice a beautiful painting depicting the moon, sun, and stars 
-on one of the walls. 
+on one of the walls. Thanks to the mirror, the objects depicted in 
+the painting now shine as if lit from within. 
 
 The room has one doorway, leading east back to the antechamber.
 #
@@ -54,8 +55,8 @@ You can climb the ladder back up to the pool room.
 Shrine
 A massive statue of a regal figure you don't recognize dominates this room. 
 The statue holds a rose in its outstretched hand. At the statue's feet, an 
-altar is adorned with what you can only assume are holy symbols. Gently holding 
-the rose, the golem has stepped aside, leaving the east exit open to you. 
+altar is adorned with what you can only assume are holy symbols. Gazing reverently at the rose you gave it, 
+the golem has stepped aside, leaving the east exit open to you. 
 
 You can exit west back to the antechamber, or you can proceed east to the treasure room.
 #

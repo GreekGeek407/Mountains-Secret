@@ -12,6 +12,7 @@ public class Golem extends NPC {
 			Game.removeInventoryItem("rose");
 			say("It is truly beautiful, isn't it? You can clearly be trusted with the treasure - use it well. I will step aside.");
 			Game.getCurrentRoom().getExit(0).setLocked(false);
+			Game.getCurrentRoom().updateDescription();
 		}
 		else
 			say("I have no use for your trinkets.");
