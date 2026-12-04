@@ -14,7 +14,7 @@ public class Mirror extends Item {
 		if (Game.getCurrentRoom().getName().equals("Outer Cave")) {
 			if (!used) {
 				Game.print("You carefully angle the mirror and focus a beam of light on "
-						+ "the gem in the wall. Suddenly, water comes pouring out of the "
+						+ "the reflective sun in the wall. Suddenly, water comes pouring out of the "
 						+ "rock face from the direction of the reflecting pool.");
 				used = true;
 				Game.rooms.get("Submerged Vault").setLocked(false);

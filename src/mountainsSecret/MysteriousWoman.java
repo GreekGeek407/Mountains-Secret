@@ -12,7 +12,7 @@ public class MysteriousWoman extends NPC {
 	public void giveBlessing() {
 		if (!blessingGiven) {
 			Game.blessPlayer();
-		blessingGiven = true;
+			blessingGiven = true;
 		}
 	}
 	
